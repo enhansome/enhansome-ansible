@@ -19,7 +19,7 @@
             "open_issues": 120,
             "owner": "geerlingguy",
             "repo": "ansible-for-devops",
-            "stars": 9963,
+            "stars": 9962,
             "topics": [
               "amazon",
               "ansible",
@@ -85,7 +85,7 @@
             "open_issues": 1944,
             "owner": "ansible",
             "repo": "awx",
-            "stars": 15652,
+            "stars": 15651,
             "topics": [
               "ansible",
               "automation",
@@ -111,11 +111,11 @@
             "id": 23267883,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:19:55Z",
-            "open_issues": 1068,
+            "last_commit": "2026-11-28T16:19:29Z",
+            "open_issues": 1067,
             "owner": "semaphoreui",
             "repo": "semaphore",
-            "stars": 14469,
+            "stars": 14470,
             "topics": [
               "ansible",
               "awx",
@@ -148,8 +148,8 @@
             "id": 12106931,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T14:53:55Z",
-            "open_issues": 140,
+            "last_commit": "2026-11-28T17:44:55Z",
+            "open_issues": 142,
             "owner": "ansible",
             "repo": "ansible-lint",
             "stars": 3940,
@@ -181,7 +181,7 @@
             "open_issues": 345,
             "owner": "Checkmarx",
             "repo": "kics",
-            "stars": 2754,
+            "stars": 2753,
             "topics": [
               "appsec",
               "cloudnative",
@@ -215,7 +215,7 @@
             "open_issues": 133,
             "owner": "ansible-community",
             "repo": "ara",
-            "stars": 2025,
+            "stars": 2023,
             "topics": [
               "ansible",
               "api",
@@ -245,7 +245,7 @@
             "open_issues": 106,
             "owner": "ansible",
             "repo": "ansible-runner",
-            "stars": 1088,
+            "stars": 1087,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:41.776Z"
@@ -579,8 +579,8 @@
             "id": 1437817890,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T10:52:53Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-28T18:37:08Z",
+            "open_issues": 1,
             "owner": "anthonyGosme",
             "repo": "speedrunner",
             "stars": 25,
@@ -936,7 +936,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:59:10.544Z",
+    "last_updated": "2026-11-28T22:26:51.368Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Ansible List",

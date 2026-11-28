@@ -58,7 +58,7 @@ For more information about communication, see the [Ansible communication guide](
 
 > Tutorials and courses to learn Ansible.
 
-* [Ansible For DevOps](https://github.com/geerlingguy/ansible-for-devops) ⭐ 9,963 | 🐛 120 | 🌐 Python | 📅 2025-05-25 - This repository contains Ansible examples developed to support different sections of `Ansible for DevOps` by Jeff Geerling, which is listed in the following section of books about Ansible.
+* [Ansible For DevOps](https://github.com/geerlingguy/ansible-for-devops) ⭐ 9,962 | 🐛 120 | 🌐 Python | 📅 2025-05-25 - This repository contains Ansible examples developed to support different sections of `Ansible for DevOps` by Jeff Geerling, which is listed in the following section of books about Ansible.
 * [Ansible Tutorial by leucos](https://github.com/leucos/ansible-tuto) ⭐ 2,292 | 🐛 9 | 🌐 Shell | 📅 2023-09-20 - 12 Step Tutorial for Ansible.
 * [How To Manage Remote Servers with Ansible](https://www.digitalocean.com/community/tutorial_series/how-to-manage-remote-servers-with-ansible) - This Tutorial goes over how to use Ansible to manage remote servers.
 * [Programming Community Curated Resources for learning Ansible](https://hackr.io/tutorials/learn-ansible) - A list of recommended resources.
@@ -95,12 +95,12 @@ For more information about communication, see the [Ansible communication guide](
 
 > Tools for and using Ansible.
 
-* [AWX](https://github.com/ansible/awx) ⭐ 15,652 | 🐛 1,944 | 🌐 Python | 📅 2026-11-26 - Web-based user interface, REST API, and task engine built on top of Ansible. It is the upstream project for Automation Controller.
-* [Ansible Semaphore](https://github.com/ansible-semaphore/semaphore) ⭐ 14,469 | 🐛 1,068 | 🌐 Go | 📅 2026-11-27 - Modern UI for managing and running Ansible playbooks.
-* [Ansible Lint](https://github.com/ansible/ansible-lint) ⭐ 3,940 | 🐛 140 | 🌐 Python | 📅 2026-11-27 - Checks Playbooks for best practices and behavior that could potentially be improved.
-* [kics](https://github.com/Checkmarx/kics) ⭐ 2,754 | 🐛 345 | 🌐 Open Policy Agent | 📅 2026-11-27 - SAST Tool that scans your Ansible infrastructure as code playbooks for security vulnerabilities, compliance issues and misconfigurations.
-* [ARA](https://github.com/ansible-community/ara) ⭐ 2,025 | 🐛 133 | 🌐 Python | 📅 2026-07-13 - Records Ansible playbooks and makes them easier to understand and troubleshoot with a reporting API, UI and CLI.
-* [ansible-runner](https://github.com/ansible/ansible-runner) ⭐ 1,088 | 🐛 106 | 🌐 Python | 📅 2026-11-12 - A tool and Python library that helps when interfacing with Ansible directly or as part of another system whether that be through a container image interface, as a standalone tool, or as a Python module that can be imported.
+* [AWX](https://github.com/ansible/awx) ⭐ 15,651 | 🐛 1,944 | 🌐 Python | 📅 2026-11-26 - Web-based user interface, REST API, and task engine built on top of Ansible. It is the upstream project for Automation Controller.
+* [Ansible Semaphore](https://github.com/ansible-semaphore/semaphore) ⭐ 14,470 | 🐛 1,067 | 🌐 Go | 📅 2026-11-28 - Modern UI for managing and running Ansible playbooks.
+* [Ansible Lint](https://github.com/ansible/ansible-lint) ⭐ 3,940 | 🐛 142 | 🌐 Python | 📅 2026-11-28 - Checks Playbooks for best practices and behavior that could potentially be improved.
+* [kics](https://github.com/Checkmarx/kics) ⭐ 2,753 | 🐛 345 | 🌐 Open Policy Agent | 📅 2026-11-27 - SAST Tool that scans your Ansible infrastructure as code playbooks for security vulnerabilities, compliance issues and misconfigurations.
+* [ARA](https://github.com/ansible-community/ara) ⭐ 2,023 | 🐛 133 | 🌐 Python | 📅 2026-07-13 - Records Ansible playbooks and makes them easier to understand and troubleshoot with a reporting API, UI and CLI.
+* [ansible-runner](https://github.com/ansible/ansible-runner) ⭐ 1,087 | 🐛 106 | 🌐 Python | 📅 2026-11-12 - A tool and Python library that helps when interfacing with Ansible directly or as part of another system whether that be through a container image interface, as a standalone tool, or as a Python module that can be imported.
 * [Ansible Playbook Grapher](https://github.com/haidaraM/ansible-playbook-grapher) ⭐ 768 | 🐛 4 | 🌐 Python | 📅 2026-11-11 - Command line tool to create a graph representing your Ansible playbook plays, tasks and roles.
 * [ansible-navigator](https://github.com/ansible/ansible-navigator) ⭐ 563 | 🐛 104 | 🌐 Python | 📅 2026-11-25 - A text-based user interface (TUI) for Ansible.
 * [Ansible Inventory Grapher](https://github.com/willthames/ansible-inventory-grapher) ⭐ 471 | 🐛 12 | 🌐 Python | 📅 2026-02-26 - Displays inventory inheritance hierarchies and the level at which variables are defined in an inventory.
@@ -113,7 +113,7 @@ For more information about communication, see the [Ansible communication guide](
 * [ansible-static-lint](https://github.com/arhuman/ansible-static-lint) ⭐ 36 | 🐛 1 | 🌐 Go | 📅 2026-11-27 - Fast, offline static linter for playbooks written in Go, implementing a subset of ansible-lint rules without requiring Python or an Ansible runtime.
 * [Ansible DocSmith](https://github.com/foundata/ansible-docsmith) ⭐ 26 | 🐛 2 | 🌐 Python | 📅 2026-10-12 - Generates Ansible role documentation from argument\_specs.yml for READMEs and default variable files.
 * [ansibledb](https://github.com/nbentoumi/ansibledb) ⭐ 26 | 🐛 1 | 🌐 JavaScript | 📅 2026-07-08 - Flask API Web server that uses MongoDB as database to store Ansible reports and facts; this tool can be used to query hosts and facters managed Ansible as well search Ansible logs.
-* [speedrunner](https://github.com/anthonyGosme/speedrunner) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2026-11-18 - Cuts the start-up time of `ansible`, `ansible-doc` and other Ansible commands by serving them from a preloaded daemon, which helps scripts that call them many times.
+* [speedrunner](https://github.com/anthonyGosme/speedrunner) ⭐ 25 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - Cuts the start-up time of `ansible`, `ansible-doc` and other Ansible commands by serving them from a preloaded daemon, which helps scripts that call them many times.
 * [ansible-doc-extractor](https://github.com/xlab-steampunk/ansible-doc-extractor) ⭐ 18 | 🐛 5 | 🌐 Python | 📅 2024-02-27 - A tool that extracts documentation from Ansible modules in the HTML form.
 * [ansible-security-scanner](https://github.com/cpeoples/ansible-security-scanner) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Static analyzer for playbooks, roles and collections covering hardcoded credentials, RCE, and supply-chain risks. Outputs SARIF, CycloneDX SBOM and GitLab SAST.
 * [antsichaut](https://github.com/ansible-community/antsichaut) ⭐ 5 | 🐛 8 | 🌐 Python | 📅 2026-11-23 - Automate the filling of a changelog.yaml used by antsibull-changelog.
@@ -183,4 +183,4 @@ For more information about communication, see the [Ansible communication guide](
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
