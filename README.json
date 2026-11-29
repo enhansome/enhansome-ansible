@@ -111,11 +111,11 @@
             "id": 23267883,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:19:29Z",
-            "open_issues": 1067,
+            "last_commit": "2026-11-29T15:54:04Z",
+            "open_issues": 1069,
             "owner": "semaphoreui",
             "repo": "semaphore",
-            "stars": 14470,
+            "stars": 14480,
             "topics": [
               "ansible",
               "awx",
@@ -148,7 +148,7 @@
             "id": 12106931,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T17:44:55Z",
+            "last_commit": "2026-11-29T21:42:43Z",
             "open_issues": 142,
             "owner": "ansible",
             "repo": "ansible-lint",
@@ -178,10 +178,10 @@
             "language": "Open Policy Agent",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T19:05:46Z",
-            "open_issues": 345,
+            "open_issues": 346,
             "owner": "Checkmarx",
             "repo": "kics",
-            "stars": 2753,
+            "stars": 2754,
             "topics": [
               "appsec",
               "cloudnative",
@@ -295,7 +295,7 @@
             "open_issues": 104,
             "owner": "ansible",
             "repo": "ansible-navigator",
-            "stars": 563,
+            "stars": 564,
             "topics": [
               "ansible",
               "ansible-commands",
@@ -330,7 +330,7 @@
             "open_issues": 12,
             "owner": "willthames",
             "repo": "ansible-inventory-grapher",
-            "stars": 471,
+            "stars": 472,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:41.776Z"
@@ -735,10 +735,10 @@
             "language": "PowerShell",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T21:05:04Z",
-            "open_issues": 53,
+            "open_issues": 54,
             "owner": "pester",
             "repo": "Pester",
-            "stars": 3388,
+            "stars": 3389,
             "topics": [
               "assertions",
               "bdd",
@@ -936,7 +936,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:26:51.368Z",
+    "last_updated": "2026-11-29T22:37:49.618Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Ansible List",
@@ -948,7 +948,7 @@
       "open_issues": 7,
       "owner": "ansible-community",
       "repo": "awesome-ansible",
-      "stars": 1973,
+      "stars": 1974,
       "topics": [
         "ansible",
         "awesome",
