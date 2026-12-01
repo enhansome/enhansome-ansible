@@ -58,7 +58,7 @@ For more information about communication, see the [Ansible communication guide](
 
 > Tutorials and courses to learn Ansible.
 
-* [Ansible For DevOps](https://github.com/geerlingguy/ansible-for-devops) ⭐ 9,962 | 🐛 120 | 🌐 Python | 📅 2025-05-25 - This repository contains Ansible examples developed to support different sections of `Ansible for DevOps` by Jeff Geerling, which is listed in the following section of books about Ansible.
+* [Ansible For DevOps](https://github.com/geerlingguy/ansible-for-devops) ⭐ 9,961 | 🐛 120 | 🌐 Python | 📅 2025-05-25 - This repository contains Ansible examples developed to support different sections of `Ansible for DevOps` by Jeff Geerling, which is listed in the following section of books about Ansible.
 * [Ansible Tutorial by leucos](https://github.com/leucos/ansible-tuto) ⭐ 2,292 | 🐛 9 | 🌐 Shell | 📅 2023-09-20 - 12 Step Tutorial for Ansible.
 * [How To Manage Remote Servers with Ansible](https://www.digitalocean.com/community/tutorial_series/how-to-manage-remote-servers-with-ansible) - This Tutorial goes over how to use Ansible to manage remote servers.
 * [Programming Community Curated Resources for learning Ansible](https://hackr.io/tutorials/learn-ansible) - A list of recommended resources.
@@ -95,28 +95,29 @@ For more information about communication, see the [Ansible communication guide](
 
 > Tools for and using Ansible.
 
-* [AWX](https://github.com/ansible/awx) ⭐ 15,651 | 🐛 1,944 | 🌐 Python | 📅 2026-11-26 - Web-based user interface, REST API, and task engine built on top of Ansible. It is the upstream project for Automation Controller.
-* [Ansible Semaphore](https://github.com/ansible-semaphore/semaphore) ⭐ 14,480 | 🐛 1,069 | 🌐 Go | 📅 2026-11-29 - Modern UI for managing and running Ansible playbooks.
-* [Ansible Lint](https://github.com/ansible/ansible-lint) ⭐ 3,940 | 🐛 142 | 🌐 Python | 📅 2026-11-29 - Checks Playbooks for best practices and behavior that could potentially be improved.
-* [kics](https://github.com/Checkmarx/kics) ⭐ 2,754 | 🐛 346 | 🌐 Open Policy Agent | 📅 2026-11-27 - SAST Tool that scans your Ansible infrastructure as code playbooks for security vulnerabilities, compliance issues and misconfigurations.
+* [AWX](https://github.com/ansible/awx) ⭐ 15,654 | 🐛 1,956 | 🌐 Python | 📅 2026-11-26 - Web-based user interface, REST API, and task engine built on top of Ansible. It is the upstream project for Automation Controller.
+* [Ansible Semaphore](https://github.com/ansible-semaphore/semaphore) ⭐ 14,489 | 🐛 1,072 | 🌐 Go | 📅 2026-11-30 - Modern UI for managing and running Ansible playbooks.
+* [Ansible Lint](https://github.com/ansible/ansible-lint) ⭐ 3,941 | 🐛 140 | 🌐 Python | 📅 2026-12-01 - Checks Playbooks for best practices and behavior that could potentially be improved.
+* [kics](https://github.com/Checkmarx/kics) ⭐ 2,756 | 🐛 347 | 🌐 Open Policy Agent | 📅 2026-11-27 - SAST Tool that scans your Ansible infrastructure as code playbooks for security vulnerabilities, compliance issues and misconfigurations.
 * [ARA](https://github.com/ansible-community/ara) ⭐ 2,023 | 🐛 133 | 🌐 Python | 📅 2026-07-13 - Records Ansible playbooks and makes them easier to understand and troubleshoot with a reporting API, UI and CLI.
 * [ansible-runner](https://github.com/ansible/ansible-runner) ⭐ 1,087 | 🐛 106 | 🌐 Python | 📅 2026-11-12 - A tool and Python library that helps when interfacing with Ansible directly or as part of another system whether that be through a container image interface, as a standalone tool, or as a Python module that can be imported.
-* [Ansible Playbook Grapher](https://github.com/haidaraM/ansible-playbook-grapher) ⭐ 768 | 🐛 4 | 🌐 Python | 📅 2026-11-11 - Command line tool to create a graph representing your Ansible playbook plays, tasks and roles.
+* [Ansible Playbook Grapher](https://github.com/haidaraM/ansible-playbook-grapher) ⭐ 768 | 🐛 7 | 🌐 Python | 📅 2026-12-01 - Command line tool to create a graph representing your Ansible playbook plays, tasks and roles.
 * [ansible-navigator](https://github.com/ansible/ansible-navigator) ⭐ 564 | 🐛 104 | 🌐 Python | 📅 2026-11-25 - A text-based user interface (TUI) for Ansible.
 * [Ansible Inventory Grapher](https://github.com/willthames/ansible-inventory-grapher) ⭐ 472 | 🐛 12 | 🌐 Python | 📅 2026-02-26 - Displays inventory inheritance hierarchies and the level at which variables are defined in an inventory.
 * [terraform.py](https://github.com/mantl/terraform.py) ⚠️ Archived - Ansible dynamic inventory script for parsing Terraform state files.
 * [TD4A](https://github.com/cidrblock/td4a) ⭐ 224 | 🐛 5 | 🌐 CSS | 📅 2023-12-19 - Design aid for building and testing jinja2 templates, combines data in yaml format with a jinja2 template and render the output.
 * [php-ansible Library](https://github.com/maschmann/php-ansible) ⭐ 215 | 🐛 8 | 🌐 PHP | 📅 2026-03-25 - OOP-Wrapper for Ansible, making Ansible available in PHP.
-* [Ansible Doctor](https://github.com/thegeeklab/ansible-doctor) ⭐ 158 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Simple annotation like documentation generator for Ansible roles based on Jinja2 templates.
+* [Ansible Doctor](https://github.com/thegeeklab/ansible-doctor) ⭐ 158 | 🐛 7 | 🌐 Python | 📅 2026-11-30 - Simple annotation like documentation generator for Ansible roles based on Jinja2 templates.
 * [Excel Ansible Inventory](https://github.com/KeyboardInterrupt/ansible_xlsx_inventory) ⭐ 103 | 🐛 5 | 🌐 Python | 📅 2020-09-22 - Turn any Excel Spreadsheet into an Ansible Inventory.
-* [aar-doc - Automated Ansible Role Documentation](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation) ⭐ 55 | 🐛 6 | 🌐 Python | 📅 2026-11-27 - Generate documentation automatically from an Ansible role's metadata.
+* [aar-doc - Automated Ansible Role Documentation](https://github.com/telekom-mms/Automated-Ansible-Role-Documentation) ⭐ 55 | 🐛 6 | 🌐 Python | 📅 2026-11-30 - Generate documentation automatically from an Ansible role's metadata.
 * [ansible-static-lint](https://github.com/arhuman/ansible-static-lint) ⭐ 36 | 🐛 1 | 🌐 Go | 📅 2026-11-27 - Fast, offline static linter for playbooks written in Go, implementing a subset of ansible-lint rules without requiring Python or an Ansible runtime.
 * [Ansible DocSmith](https://github.com/foundata/ansible-docsmith) ⭐ 26 | 🐛 2 | 🌐 Python | 📅 2026-10-12 - Generates Ansible role documentation from argument\_specs.yml for READMEs and default variable files.
 * [ansibledb](https://github.com/nbentoumi/ansibledb) ⭐ 26 | 🐛 1 | 🌐 JavaScript | 📅 2026-07-08 - Flask API Web server that uses MongoDB as database to store Ansible reports and facts; this tool can be used to query hosts and facters managed Ansible as well search Ansible logs.
-* [speedrunner](https://github.com/anthonyGosme/speedrunner) ⭐ 25 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - Cuts the start-up time of `ansible`, `ansible-doc` and other Ansible commands by serving them from a preloaded daemon, which helps scripts that call them many times.
+* [speedrunner](https://github.com/anthonyGosme/speedrunner) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Cuts the start-up time of `ansible`, `ansible-doc` and other Ansible commands by serving them from a preloaded daemon, which helps scripts that call them many times.
+* [Tangsible](https://github.com/claude42/tangsible) ⭐ 23 | 🐛 0 | 🌐 Go | 📅 2026-11-30 - An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.
 * [ansible-doc-extractor](https://github.com/xlab-steampunk/ansible-doc-extractor) ⭐ 18 | 🐛 5 | 🌐 Python | 📅 2024-02-27 - A tool that extracts documentation from Ansible modules in the HTML form.
-* [ansible-security-scanner](https://github.com/cpeoples/ansible-security-scanner) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Static analyzer for playbooks, roles and collections covering hardcoded credentials, RCE, and supply-chain risks. Outputs SARIF, CycloneDX SBOM and GitLab SAST.
-* [antsichaut](https://github.com/ansible-community/antsichaut) ⭐ 5 | 🐛 8 | 🌐 Python | 📅 2026-11-23 - Automate the filling of a changelog.yaml used by antsibull-changelog.
+* [ansible-security-scanner](https://github.com/cpeoples/ansible-security-scanner) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Static analyzer for playbooks, roles and collections covering hardcoded credentials, RCE, and supply-chain risks. Outputs SARIF, CycloneDX SBOM and GitLab SAST.
+* [antsichaut](https://github.com/ansible-community/antsichaut) ⭐ 5 | 🐛 8 | 🌐 Python | 📅 2026-11-30 - Automate the filling of a changelog.yaml used by antsibull-changelog.
 * [ansible-vars](https://github.com/xorwow/ansible-vars) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-12-05 - `ansible-vault` replacement that supports encrypting individual vault variables.
 * [Automation Controller](https://www.ansible.com/products/controller) - Formerly Ansible Tower, this Red Hat product helps you scale IT automation, manage complex deployments and speed productivity. Extend the power of Ansible to your entire team.
 * [Ansible cmdb](https://github.com/fboender/ansible-cmdb) - Takes the output of Ansible's fact gathering and converts it into a static HTML page.
@@ -138,7 +139,7 @@ For more information about communication, see the [Ansible communication guide](
 
 > Best practices and other opinions on Ansible.
 
-* [Testing Ansible Roles Against Windows with Test-Kitchen](https://hodgkins.io/testing-ansible-roles-windows-test-kitchen) - Using Test-Kitchen with Ansible to apply playbooks to Windows machines and test them with [Pester](https://github.com/pester/Pester/) ⭐ 3,389 | 🐛 54 | 🌐 PowerShell | 📅 2026-11-26.
+* [Testing Ansible Roles Against Windows with Test-Kitchen](https://hodgkins.io/testing-ansible-roles-windows-test-kitchen) - Using Test-Kitchen with Ansible to apply playbooks to Windows machines and test them with [Pester](https://github.com/pester/Pester/) ⭐ 3,389 | 🐛 57 | 🌐 PowerShell | 📅 2026-12-01.
 * [Enhancing Ansible Development with SOLID Principles](https://github.com/kksat/SOLID-Ansible) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2024-12-03 - Discover how the fundamental principles of SOLID—Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion—can significantly elevate your Ansible role and playbook development.
 * [Ansible (Real Life) Good Practices](https://reinteractive.com/posts/167-ansible-real-life-good-practices) - Best practice guidelines.
 * [Ansible Best Practices by AndiDog](https://andidog.de/blog/2017-04-24-ansible-best-practices) - Practices covering many aspects of an Ansible setup, including hints to support different environments (testing, staging, production).
@@ -168,7 +169,7 @@ For more information about communication, see the [Ansible communication guide](
   * [Ansible vim](https://github.com/pearofducks/ansible-vim) ⭐ 823 | 🐛 2 | 🌐 Vim Script | 📅 2026-05-20 - A vim syntax plugin for Ansible 2.x, it supports YAML playbooks, Jinja2 templates, and Ansible's hosts files.
   * [Ansible vim and neovim plugin](https://www.npmjs.com/package/@yaegassy/coc-ansible) - A vim plugin (lsp client) for Ansible, it supports autocompletion, syntax highlighting, hover, diagnostics, and goto support.
 * [Emacs](https://www.gnu.org/software/emacs/) - A free, open-source text editor and IDE that supports auto-indentation, syntax highlighting and a built in terminal shell (among other things):
-  * [magit-mode](https://github.com/magit/magit) ⭐ 7,266 | 🐛 9 | 🌐 Emacs Lisp | 📅 2026-11-21 - Git porcelain within Emacs.
+  * [magit-mode](https://github.com/magit/magit) ⭐ 7,264 | 🐛 9 | 🌐 Emacs Lisp | 📅 2026-11-30 - Git porcelain within Emacs.
   * [yaml-mode](https://github.com/yoshiki/yaml-mode) ⭐ 522 | 🐛 17 | 🌐 Emacs Lisp | 📅 2026-08-30 - YAML highlighting and syntax checking.
   * [jinja2-mode](https://github.com/paradoxxxzero/jinja2-mode) ⭐ 73 | 🐛 12 | 🌐 Emacs Lisp | 📅 2023-12-27 - Jinja2 highlighting and syntax checking.
   * [flymake-ansible-lint](https://github.com/jamescherti/flymake-ansible-lint.el) ⭐ 12 | 🐛 1 | 🌐 Emacs Lisp | 📅 2026-11-10 - Ansible Lint integration with automatic/continuous annotation of errors, warnings, and info while editing.
@@ -183,4 +184,4 @@ For more information about communication, see the [Ansible communication guide](
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
